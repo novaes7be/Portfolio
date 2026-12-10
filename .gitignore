@@ -1,3 +1,8 @@
 node_modules
 dist
 *.tsbuildinfo
+
+# Arquivos locais de ferramentas
+CLAUDE.md
+CLAUDE.local.md
+.claude/
